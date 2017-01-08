@@ -10,6 +10,14 @@ From the outset there are a small set of unit tests that will be extended over t
 
 The code is currently built using `clang`.  Go to the top level directory and run `make`.
 
+# Design #
+
+The design follows the essential approaches to simple maths operations that are usually taught in schools.  While most people are familiar with this approach using base 10 (decimal) digits, the same approach works for base 2 (binary) digits just as well, although binary is slower to use long-hand.  When using binary digits it is possible to implement all operations using just addition, subtraction and bit shifting, but if we use any larger digit size then divide operations require multiplication too.
+
+In our case we want things to be as fast as we can, so we default to using digits that are much larger: 32 bits.  In theory we could make these larger still with some 64-bit CPUs, and the software is designed with the idea that this might happen in the future.
+
+Throughout the code I've tried to comment on the algorithms that are being used as making them comprehensible is actually more important than anything else at this point.
+
 # Performance Results #
 
 Running `natural_check -v` on an Intel Core i7 @ 2.8 GHz gives results such as these:
