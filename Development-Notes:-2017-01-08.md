@@ -96,3 +96,5 @@ prn 6      |      39124 | pass | 0XFEDCFEDC0123456789
 prn 7      |      52489 | pass | 0775563766700044321263611
 All tests passed
 ```
+
+The result format is the test name, runtime in CPU clocks, test status, and the computed result.
