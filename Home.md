@@ -12,4 +12,4 @@ It is written in C++14.  There is no intention to support earlier versions.
 
 ## Development Notes ##
 
-Part of the aim of this library project is to document the development process.
+Part of the aim of this library project is to document the development process.  See: [[Development Notes|Development Notes]]
