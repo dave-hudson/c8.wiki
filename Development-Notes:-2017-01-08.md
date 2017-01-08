@@ -8,7 +8,7 @@ From the outset there are a small set of unit tests that will be extended over t
 
 # Build environment #
 
-The code is currently built using `clang`.  Go to the top level directory and run `make`
+The code is currently built using `clang`.  Go to the top level directory and run `make`.
 
 # Performance Results #
 
