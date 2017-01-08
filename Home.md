@@ -1,5 +1,3 @@
-# c8 - C++ "Calculate" Big Number Library #
-
 c8 is designed as an easy-to-use big number library that has no dependencies other than the standard C++ libraries provided with gcc or clang.
 
 ## Number Types ##
