@@ -7,7 +7,7 @@ c8 is designed as an easy-to-use big number library that has no dependencies oth
 
 # Implementation #
 
-It is written in C++14.  There is no intention to support earlier versions.
+It is written in C++14.  There is no intention to formally support earlier versions.
 
 # Development Notes #
 
