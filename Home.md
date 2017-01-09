@@ -2,8 +2,8 @@ c8 is designed as an easy-to-use big number library that has no dependencies oth
 
 # Number Types #
 
-`c8::natural` provides natural numbers.
-`c8::integer` provides integers.
+* `c8::natural` provides natural numbers.
+* `c8::integer` provides integers.
 
 # Implementation #
 
