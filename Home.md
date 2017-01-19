@@ -8,6 +8,14 @@ c8 provides supports for three primary classes of numbers:
 * `c8::integer` provides integers.
 * `c8::rational` provides rational numbers.
 
+# FAQ #
+
+Lots of questions and answers about the project.  See [[FAQ]]
+
+# License #
+
+The code is licensed under a 3 clause BSD license.
+
 # Implementation #
 
 It is written in C++14.  There is no intention to formally support earlier versions.
