@@ -8,13 +8,15 @@ c8 provides supports for three primary classes of numbers:
 * `c8::integer` provides integers.
 * `c8::rational` provides rational numbers.
 
+Between these 3 it's possible to represent all of the interesting numbers that a computer can directly represent, with floating point numbers are a subset of the set of rational numbers.  By using rationals instead of floating point it's also much easier to avoid some causes of errors.
+
 # FAQ #
 
 Lots of questions and answers about the project.  See [[FAQ]]
 
 # License #
 
-The code is licensed under a 3 clause BSD license.
+The code is licensed under a 3-clause BSD license.
 
 # Implementation #
 
