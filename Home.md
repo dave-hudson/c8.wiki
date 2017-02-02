@@ -12,7 +12,7 @@ Between these 3 it's possible to represent all of the interesting numbers that a
 
 # FAQ #
 
-Some questions and answers about the project.  See [[FAQ]]
+Questions and answers about the project.  See: [[FAQ]]
 
 # License #
 
