@@ -1,4 +1,4 @@
-c8 is designed as an easy-to-use big number (unlimited precision) library that has no dependencies other than the standard C++ libraries provided with gcc or clang.
+c8 (calculate) is designed as an easy-to-use arbitrary precision (big number) maths library that has no dependencies other than the standard C++ libraries provided with gcc or clang.
 
 # Number Types #
 
