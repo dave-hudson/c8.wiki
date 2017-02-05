@@ -1,5 +1,7 @@
 c8 (calculate) is designed as an easy-to-use arbitrary precision (big number) maths library that has no dependencies other than the standard C++ libraries provided with gcc or clang.
 
+Its design emphasizes ease of use, but is intended to be used in high performance applications.
+
 # Number Types #
 
 c8 provides supports for three primary classes of numbers:
@@ -8,7 +10,9 @@ c8 provides supports for three primary classes of numbers:
 * `c8::integer` provides integers.
 * `c8::rational` provides rational numbers.
 
-Between these 3 it's possible to represent all of the interesting numbers that a computer can directly represent, with floating point numbers are a subset of the set of rational numbers.  By using rationals instead of floating point it's also much easier to avoid some types of computational error.
+Each class supports functions to construct objects from, and to export object values to, standard C++ value types.
+
+Between the three classes it's possible to represent all of the interesting numbers that a computer can directly represent, since floating point numbers are a subset of the set of rational numbers.  By using rationals instead of floating point it's also much easier to avoid some types of computational error.
 
 # FAQ #
 
