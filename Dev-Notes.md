@@ -1,5 +1,6 @@
 Development notes for the c8 project.
 
+* [[Dev Notes: 2017_02_16]]
 * [[Dev Notes: 2017_02_15]]
 * [[Dev Notes: 2017_02_11]]
 * [[Dev Notes: 2017_02_07]]
