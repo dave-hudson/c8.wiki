@@ -1,7 +1,5 @@
 # Why A New Library? #
 
-First, to clarify:  There are definitely faster, and more capable arbitrary precision maths libraries around, although over time the performance and capabilities will continue to be improved :-) 
-
 I built this for lots of different reasons:
 
 * I often build mathematical simulations for problems I want to investigate, and as a programmer I tend to write programs to do this rather than use other modelling frameworks.  Some of the simulations are things I share as open source projects, and so I wanted something that was stand-alone and non-proprietary, but some of them aren't open and I didn't want the restrictions that a GPL or LGPL license might imply.  I also didn't want to have to include a huge framework to build simple programs :-)
