@@ -24,7 +24,7 @@ Questions and answers about the project.  See: [[FAQ]]
 
 # License #
 
-The code is licensed under a 3-clause BSD license.
+The code is licensed under a 3-clause BSD license.   See: [[FAQ]]
 
 # Implementation #
 
