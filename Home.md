@@ -12,7 +12,11 @@ c8 provides supports for three primary classes of numbers:
 
 Each class supports functions to construct objects from, and to export object values to, standard C++ value types.
 
-Between the three classes it's possible to represent all of the interesting numbers that a computer can directly represent, since floating point numbers are a subset of the set of rational numbers.  By using rationals instead of floating point it's also much easier to avoid some types of computational error.
+Between the three classes it's possible to represent all the interesting numbers that a computer can directly represent, since floating point numbers are a subset of the set of rational numbers.  By using rationals instead of floating point it's also much easier to avoid some types of computational error.
+
+# Documentation #
+
+Coming soon!
 
 # FAQ #
 
