@@ -6,9 +6,9 @@ The design of c8 emphasizes ease of use, but it is intended to be used in high p
 
 c8 provides supports for three primary classes of numbers:
 
-* `c8::natural` provides natural numbers.
-* `c8::integer` provides integers.
-* `c8::rational` provides rational numbers.
+* `c8::natural` provides natural numbers (between zero and +infinity).
+* `c8::integer` provides integers (between -infinity and +infinity).
+* `c8::rational` provides rational numbers (all ratios between -infinity and +infinity).
 
 Each class supports functions to construct objects from, and to export object values to, standard C++ value types.
 
