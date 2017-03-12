@@ -2,7 +2,7 @@
 
 c8 (calculate) is designed as an easy-to-use arbitrary precision (big number) maths library that has no dependencies other than the standard C++ libraries provided with gcc or clang.
 
-Its design emphasizes ease of use, but is intended to be used in high performance applications.
+The design of c8 emphasizes ease of use, but is intended to be used in high performance applications.
 
 c8 provides supports for three primary classes of numbers:
 
