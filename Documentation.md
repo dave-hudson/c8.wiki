@@ -2,6 +2,20 @@
 
 c8 is an arbitrary precision arithmetic library written in C++.  It provides 3 public classes, `c8::natural`, `c8::integer`, and `c8::rational`.  These types represent natural numbers (0 and positive integers), integers, and rational numbers respectively.
 
+Aside from constructors and destructors, the general approach within the library is to support standard C++ operators.  Each class has additional methods where they make sense, however.
+
+## c8::natural ##
+
+TBD
+
+## c8::integer ##
+
+TBD
+
+## c8::rational ##
+
+TBD
+
 More to follow!
 
 # Implementation #
