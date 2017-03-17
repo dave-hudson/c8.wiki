@@ -11,7 +11,7 @@ Aside from constructors and destructors, the general approach within the library
 * `natural(unsigned long long v)`
   * Constructs a natural number with a value of "v".
 * `natural(const std::string &v)`
-  * Constructs a natural number by parsing the string "v".  "v" may have a previx of "0" for an octal value, or "0x" for a hexadecimal value.
+  * Constructs a natural number by parsing the string "v".  "v" may have a prefix of "0" for an octal value, or "0x" for a hexadecimal value.
 * `natural(const natural &v)`
   * Copy constructor.  New natural number will have the same value as "v".
 * `~natural()`
