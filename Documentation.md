@@ -11,7 +11,7 @@ Aside from constructors and destructors, the general approach within the library
 * `natural(unsigned long long v)`
   * Constructs a natural number with a value of `v`.
 * `natural(const std::string &v)`
-  * Constructs a natural number by parsing the string `v`.  `v` may have a prefix of "`0`" for an octal value, or "`0x`" for a hexadecimal value.
+  * Constructs a natural number by parsing the string `v`.  `v` may have a prefix of "0" for an octal value, or "0x" for a hexadecimal value.
 * `natural(const natural &v)`
   * Copy constructor.  New natural number will have the same value as `v`.
 * `natural(natural &&v)
@@ -22,6 +22,44 @@ Aside from constructors and destructors, the general approach within the library
   * Copy assignment operator.  Target natural number becomes equal to `v`.
 * `auto operator =(const natural &&v) noexcept -> natural &`
   * Move assignment operator.  Target natural number takes all of the characteristics of `v`, and `v` is left as zero.
+* `auto count_bits() const noexcept -> unsigned int`
+* `auto compare(const natural &v) const noexcept -> comparison`
+* `auto operator +(natural_digit v) const -> natural`
+* `auto operator +(const natural &v) const -> natural`
+* `auto operator +=(natural_digit v) -> natural &`
+* `auto operator +=(const natural &v) -> natural &`
+* `auto operator -(natural_digit v) const -> natural`
+* `auto operator -(const natural &v) const -> natural`
+* `auto operator -=(natural_digit v) -> natural &`
+* `auto operator -=(const natural &v) -> natural &`
+* `auto operator <<(unsigned int count) const -> natural`
+* `auto operator <<=(unsigned int count) -> natural &`
+* `auto operator >>(unsigned int count) const -> natural`
+* `auto operator >>=(unsigned int count) -> natural &`
+* `auto operator *(natural_digit v) const -> natural`
+* `auto operator *(const natural &v) const -> natural`
+* `auto operator *=(natural_digit v) -> natural &`
+* `auto operator *=(const natural &v) -> natural &`
+* `auto operator /(natural_digit v) const -> natural`
+* `auto operator /(const natural &v) const -> natural`
+* `auto operator /=(natural_digit v) -> natural &`
+* `auto operator /=(const natural &v) -> natural &`
+* `auto operator %(natural_digit v) const -> natural_digit`
+* `auto operator %(const natural &v) const -> natural`
+* `auto operator %=(natural_digit v) -> natural &`
+* `auto operator %=(const natural &v) -> natural &`
+* `auto divide_modulus(natural_digit v) const -> std::pair<natural, natural_digit>`
+* `auto divide_modulus(const natural &v) const -> std::pair<natural, natural>`
+* `auto gcd(const natural &v) const -> natural`
+* `auto to_unsigned_long_long() const -> unsigned long long`
+* `friend auto operator <<(std::ostream &outstr, const natural &v) -> std::ostream &`
+* `auto is_zero() const noexcept -> bool`
+* `auto operator ==(const natural &v) const -> bool`
+* `auto operator !=(const natural &v) const -> bool`
+* `auto operator >(const natural &v) const -> bool`
+* `auto operator >=(const natural &v) const -> bool`
+* `auto operator <(const natural &v) const -> bool`
+* `auto operator <=(const natural &v) const -> bool`
 
 TBD
 
