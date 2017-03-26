@@ -14,10 +14,14 @@ Aside from constructors and destructors, the general approach within the library
   * Constructs a natural number by parsing the string "v".  "v" may have a prefix of "0" for an octal value, or "0x" for a hexadecimal value.
 * `natural(const natural &v)`
   * Copy constructor.  New natural number will have the same value as "v".
+* `natural(natural &&v)
+  * Move constructor.  New natural number will have the contents of "v", and "v" will be left as zero.
 * `~natural()`
   * Destructor.
 * `auto operator =(const natural &v) -> natural &`
-  * Copy assignment operator.  Target natural becomes equal to "v".
+  * Copy assignment operator.  Target natural number becomes equal to "v".
+* `auto operator =(const natural &&v) noexcept -> natural &`
+  * Move assignment operator.  Target natural number takes all of the characteristics of "v", and "v" is left as zero.
 
 TBD
 
