@@ -7,7 +7,7 @@ Aside from constructors and destructors, the general approach within the library
 ## c8::natural ##
 
 * `natural()`
-  * Constructs a natural number with a value of zero.
+  Constructs a natural number with a value of zero.
 * `natural(unsigned long long v)`
   * Constructs a natural number with a value of `v`.
 * `natural(const std::string &v)`
