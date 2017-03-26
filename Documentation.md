@@ -7,7 +7,7 @@ Aside from constructors and destructors, the general approach within the library
 ## c8::natural ##
 
 * `natural()`
-  Constructs a natural number with a value of zero.
+  * Constructs a natural number with a value of zero.
 * `natural(unsigned long long v)`
   * Constructs a natural number with a value of `v`.
 * `natural(const std::string &v)`
@@ -23,45 +23,81 @@ Aside from constructors and destructors, the general approach within the library
 * `auto operator =(const natural &&v) noexcept -> natural &`
   * Move assignment operator.  Target natural number takes all of the characteristics of `v`, and `v` is left as zero.
 * `auto count_bits() const noexcept -> unsigned int`
+  * TBD
 * `auto compare(const natural &v) const noexcept -> comparison`
+  * TBD
 * `auto operator +(natural_digit v) const -> natural`
+  * TBD
 * `auto operator +(const natural &v) const -> natural`
+  * TBD
 * `auto operator +=(natural_digit v) -> natural &`
+  * TBD
 * `auto operator +=(const natural &v) -> natural &`
+  * TBD
 * `auto operator -(natural_digit v) const -> natural`
+  * TBD
 * `auto operator -(const natural &v) const -> natural`
+  * TBD
 * `auto operator -=(natural_digit v) -> natural &`
+  * TBD
 * `auto operator -=(const natural &v) -> natural &`
+  * TBD
 * `auto operator <<(unsigned int count) const -> natural`
+  * TBD
 * `auto operator <<=(unsigned int count) -> natural &`
+  * TBD
 * `auto operator >>(unsigned int count) const -> natural`
+  * TBD
 * `auto operator >>=(unsigned int count) -> natural &`
+  * TBD
 * `auto operator *(natural_digit v) const -> natural`
+  * TBD
 * `auto operator *(const natural &v) const -> natural`
+  * TBD
 * `auto operator *=(natural_digit v) -> natural &`
+  * TBD
 * `auto operator *=(const natural &v) -> natural &`
+  * TBD
 * `auto operator /(natural_digit v) const -> natural`
+  * TBD
 * `auto operator /(const natural &v) const -> natural`
+  * TBD
 * `auto operator /=(natural_digit v) -> natural &`
+  * TBD
 * `auto operator /=(const natural &v) -> natural &`
+  * TBD
 * `auto operator %(natural_digit v) const -> natural_digit`
+  * TBD
 * `auto operator %(const natural &v) const -> natural`
+  * TBD
 * `auto operator %=(natural_digit v) -> natural &`
+  * TBD
 * `auto operator %=(const natural &v) -> natural &`
+  * TBD
 * `auto divide_modulus(natural_digit v) const -> std::pair<natural, natural_digit>`
+  * TBD
 * `auto divide_modulus(const natural &v) const -> std::pair<natural, natural>`
+  * TBD
 * `auto gcd(const natural &v) const -> natural`
+  * TBD
 * `auto to_unsigned_long_long() const -> unsigned long long`
+  * TBD
 * `friend auto operator <<(std::ostream &outstr, const natural &v) -> std::ostream &`
+  * TBD
 * `auto is_zero() const noexcept -> bool`
+  * TBD
 * `auto operator ==(const natural &v) const -> bool`
+  * TBD
 * `auto operator !=(const natural &v) const -> bool`
+  * TBD
 * `auto operator >(const natural &v) const -> bool`
+  * TBD
 * `auto operator >=(const natural &v) const -> bool`
+  * TBD
 * `auto operator <(const natural &v) const -> bool`
+  * TBD
 * `auto operator <=(const natural &v) const -> bool`
-
-TBD
+  * TBD
 
 ## c8::integer ##
 
