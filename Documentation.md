@@ -101,7 +101,84 @@ Aside from constructors and destructors, the general approach within the library
 
 ## c8::integer ##
 
-TBD
+* `integer()`
+  * TBD
+* `integer(long long v)`
+  * TBD
+* `integer(natural v) : magnitude_(v)`
+  * TBD
+* `integer(const std::string &v)`
+  * TBD
+* `integer(const integer &v) = default`
+  * TBD
+* `integer(integer &&v) = default`
+  * TBD
+* `~integer() = default`
+  * TBD
+* `auto operator =(const integer &v) -> integer & = default`
+  * TBD
+* `auto operator =(integer &&v) -> integer & = default`
+  * TBD
+* `auto operator +(const integer &v) const -> integer`
+  * TBD
+* `auto operator +=(const integer &v) -> integer &`
+  * TBD
+* `auto operator -(const integer &v) const -> integer`
+  * TBD
+* `auto operator -=(const integer &v) -> integer &`
+  * TBD
+* `auto operator >>(unsigned int count) const -> integer`
+  * TBD
+* `auto operator <<(unsigned int count) const -> integer`
+  * TBD
+* `auto operator *(const integer &v) const -> integer`
+  * TBD
+* `auto divide_modulus(const integer &v) const -> std::pair<integer, integer>`
+  * TBD
+* `auto operator /(const integer &v) const -> integer`
+  * TBD
+* `auto operator %(const integer &v) const -> integer`
+  * TBD
+* `auto compare(const integer &v) const -> comparison`
+  * TBD
+* `auto to_long_long() const -> long long`
+  * TBD
+* `friend auto operator <<(std::ostream &outstr, const integer &v) -> std::ostream &`
+  * TBD
+* `auto operator <<=(unsigned int count) -> integer &`
+  * TBD
+* `auto operator >>=(unsigned int count) -> integer &`
+  * TBD
+* `auto operator *=(const integer &v) -> integer &`
+  * TBD
+* `auto operator /=(const integer &v) -> integer &`
+  * TBD
+* `auto operator %=(const integer &v) -> integer &`
+  * TBD
+* `auto is_zero() const noexcept -> bool`
+  * TBD
+* `auto is_negative() const -> bool`
+  * TBD
+* `auto abs() const -> natural`
+  * TBD
+* `auto negate() -> integer &`
+  * TBD
+* `auto gcd(const integer &v) const -> integer`
+  * TBD
+* `auto operator -() const -> integer`
+  * TBD
+* `auto operator ==(const integer &v) const -> bool`
+  * TBD
+* `auto operator !=(const integer &v) const -> bool`
+  * TBD
+* `auto operator >(const integer &v) const -> bool`
+  * TBD
+* `auto operator >=(const integer &v) const -> bool`
+  * TBD
+* `auto operator <(const integer &v) const -> bool`
+  * TBD
+* `auto operator <=(const integer &v) const -> bool`
+  * TBD
 
 ## c8::rational ##
 
