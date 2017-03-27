@@ -20,7 +20,7 @@ Constructs a natural number by parsing the string `v`.  `v` may have a prefix of
 
 ### `natural(const natural &v)` ###
 
-Copy constructor.  New natural number will have the same value as `v`.
+Copy constructor.  The new natural number will have the same value as `v`.
 
 ### `natural(natural &&v)` ###
 
