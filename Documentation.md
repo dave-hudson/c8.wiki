@@ -109,15 +109,15 @@ Aside from constructors and destructors, the general approach within the library
   * TBD
 * `integer(const std::string &v)`
   * TBD
-* `integer(const integer &v) = default`
+* `integer(const integer &v)`
   * TBD
-* `integer(integer &&v) = default`
+* `integer(integer &&v)`
   * TBD
-* `~integer() = default`
+* `~integer()`
   * TBD
-* `auto operator =(const integer &v) -> integer & = default`
+* `auto operator =(const integer &v) -> integer &`
   * TBD
-* `auto operator =(integer &&v) -> integer & = default`
+* `auto operator =(integer &&v) -> integer &`
   * TBD
 * `auto operator +(const integer &v) const -> integer`
   * TBD
@@ -182,7 +182,66 @@ Aside from constructors and destructors, the general approach within the library
 
 ## c8::rational ##
 
-TBD
+* `rational()`
+  * TBD
+* `rational(long long n, long long d = 1)`
+  * TBD
+* `rational(integer n, integer d)`
+  * TBD
+* `rational(double v)`
+  * TBD
+* `rational(const std::string &v)`
+  * TBD
+* `rational(const rational &v)`
+  * TBD
+* `rational(rational &&v)`
+  * TBD
+* `~rational()`
+  * TBD
+* `auto operator =(const rational &v) -> rational &`
+  * TBD
+* `auto operator =(rational &&v) -> rational &`
+  * TBD
+* `auto operator +(const rational &v) const -> rational`
+  * TBD
+* `auto operator +=(const rational &v) -> rational &`
+  * TBD
+* `auto operator -(const rational &v) const -> rational`
+  * TBD
+* `auto operator -=(const rational &v) -> rational &`
+  * TBD
+* `auto operator *(const rational &v) const -> rational`
+  * TBD
+* `auto operator *=(const rational &v) -> rational &`
+  * TBD
+* `auto operator /(const rational &v) const -> rational`
+  * TBD
+* `auto operator /=(const rational &v) -> rational &`
+  * TBD
+* `auto compare(const rational &v) const -> comparison`
+  * TBD
+* `auto to_double() const -> double`
+  * TBD
+* `friend auto operator <<(std::ostream &outstr, const rational &v) -> std::ostream &`
+  * TBD
+* `auto to_parts() const -> std::pair<integer, integer>`
+  * TBD
+* `auto operator -() const -> rational`
+  * TBD
+* `auto operator ==(const rational &v) const -> bool`
+  * TBD
+* `auto operator !=(const rational &v) const -> bool`
+  * TBD
+* `auto operator >(const rational &v) const -> bool`
+  * TBD
+* `auto operator >=(const rational &v) const -> bool`
+  * TBD
+* `auto operator <(const rational &v) const -> bool`
+  * TBD
+* `auto operator <=(const rational &v) const -> bool`
+  * TBD
+* `auto is_zero() const noexcept -> bool`
+  * TBD
 
 More to follow!
 
