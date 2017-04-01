@@ -1,6 +1,6 @@
 # Navigation #
 
 * [[Home]]
-* [[Documentation]]
+* [Documentation](c8)
 * [[FAQ]]
 * [[Dev Notes]]
