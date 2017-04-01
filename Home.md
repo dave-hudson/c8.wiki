@@ -16,7 +16,7 @@ Between the three classes it's possible to represent all the interesting numbers
 
 # Documentation #
 
-Documentation to use this project.  See: [Documentation](c8)
+Documentation to use this project.  See: [[Documentation]]
 
 # FAQ #
 
