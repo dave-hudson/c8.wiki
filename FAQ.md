@@ -13,3 +13,7 @@ I built this for lots of different reasons:
 # Why A BSD License? #
 
 In the past I've written a lot of code under many different open source and closed source licenses.  In this instance I wanted to make it possible to use what I've written in both open and closed software, and without significant burdens on either.  I thought about making this public domain, but I firmly believe that authors/creators should be credited for their work because they've often invested substantial amounts of time in it.  A 3-clause BSD license seems like a good balance.
+
+# The Wiki Documentation Looks Slightly Odd? #
+
+The Wiki documentation pages are identical (the same .md files) as the files found in the doc/*.md sources.  This means there have to be some compromises, but hopefully nothing too distracting :-)
