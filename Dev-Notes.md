@@ -4,6 +4,7 @@ The notes include things like performance measurements, and thoughts about the w
 
 The entries are in reverse chronological order (newest first):
 
+* [[Dev Notes: 2017_05_01]]
 * [[Dev Notes: 2017_04_20]]
 * [[Dev Notes: 2017_04_19]]
 * [[Dev Notes: 2017_04_01]]
