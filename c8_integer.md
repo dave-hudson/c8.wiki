@@ -6,54 +6,42 @@
 
 * [integer](c8_integer_integer)
 
-Construct a integer number.
-
 ## Destructor ##
 
 * ~integer
 
-Destroy (and free all resources allocated to) a integer number.
-
 ## Comparison Operators ##
 
-* [operator ==](c8_integer_operator_compare)
-* [operator !=](c8_integer_operator_compare)
-* [operator >](c8_integer_operator_compare)
-* [operator >=](c8_integer_operator_compare)
-* [operator &lt;](c8_integer_operator_compare)
-* [operator &lt;=](c8_integer_operator_compare)
-
-Compare this integer number with another.
+* [operator ==](c8_integer_operator_eqeq)
+* [operator !=](c8_integer_operator_exeq)
+* [operator >](c8_integer_operator_gt)
+* [operator >=](c8_integer_operator_gteq)
+* [operator &lt;](c8_integer_operator_lt)
+* [operator &lt;=](c8_integer_operator_lteq)
 
 ## Arithmetic Operators ##
 
-* [operator +](c8_integer_operator_arithmetic)
-* [operator -](c8_integer_operator_arithmetic)
-* [operator *](c8_integer_operator_arithmetic)
-* [operator /](c8_integer_operator_arithmetic)
-* [operator %](c8_integer_operator_arithmetic)
-
-Perform arithmetic with this number.
+* [operator +](c8_integer_operator_pl)
+* [operator -](c8_integer_operator_mi)
+* [operator *](c8_integer_operator_mu)
+* [operator /](c8_integer_operator_di)
+* [operator %](c8_integer_operator_mo)
 
 ## Bitwise Operators ##
 
-* [operator &lt;&lt;](c8_integer_operator_bitwise)
-* [operator >>](c8_integer_operator_bitwise)
-
-Perform bitwise operations on this number.
+* [operator &lt;&lt;](c8_integer_operator_ltlt)
+* [operator >>](c8_integer_operator_gtgt)
 
 ## Assignment Operators ##
 
-* [operator =](c8_integer_operator_assign)
-* [operator +=](c8_integer_operator_assign)
-* [operator -=](c8_integer_operator_assign)
-* [operator *=](c8_integer_operator_assign)
-* [operator /=](c8_integer_operator_assign)
-* [operator %=](c8_integer_operator_assign)
-* [operator &lt;&lt;=](c8_integer_operator_assign)
-* [operator >>=](c8_integer_operator_assign)
-
-Perform assignment operations on this number.
+* [operator =](c8_integer_operator_eq)
+* [operator +=](c8_integer_operator_pleq)
+* [operator -=](c8_integer_operator_mieq)
+* [operator *=](c8_integer_operator_mueq)
+* [operator /=](c8_integer_operator_dieq)
+* [operator %=](c8_integer_operator_moeq)
+* [operator &lt;&lt;=](c8_integer_operator_ltlteq)
+* [operator >>=](c8_integer_operator_gtgteq)
 
 ## Public Member Functions ##
 
@@ -68,4 +56,8 @@ Perform assignment operations on this number.
 * `friend auto operator <<(std::ostream &outstr, const integer &v) -> std::ostream &`
 
 TBD
+
+## See Also ##
+
+* [c8 library](c8)
 

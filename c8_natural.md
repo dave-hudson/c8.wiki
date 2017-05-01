@@ -6,54 +6,42 @@
 
 * [natural](c8_natural_natural)
 
-Construct a natural number.
-
 ## Destructor ##
 
 * ~natural
 
-Destroy (and free all resources allocated to) a natural number.
-
 ## Comparison Operators ##
 
-* [operator ==](c8_natural_operator_compare)
-* [operator !=](c8_natural_operator_compare)
-* [operator >](c8_natural_operator_compare)
-* [operator >=](c8_natural_operator_compare)
-* [operator &lt;](c8_natural_operator_compare)
-* [operator &lt;=](c8_natural_operator_compare)
-
-Compare this natural number with another.
+* [operator ==](c8_natural_operator_eqeq)
+* [operator !=](c8_natural_operator_exeq)
+* [operator >](c8_natural_operator_gt)
+* [operator >=](c8_natural_operator_gteq)
+* [operator &lt;](c8_natural_operator_lt)
+* [operator &lt;=](c8_natural_operator_lteq)
 
 ## Arithmetic Operators ##
 
-* [operator +](c8_natural_operator_arithmetic)
-* [operator -](c8_natural_operator_arithmetic)
-* [operator *](c8_natural_operator_arithmetic)
-* [operator /](c8_natural_operator_arithmetic)
-* [operator %](c8_natural_operator_arithmetic)
-
-Perform arithmetic with this number.
+* [operator +](c8_natural_operator_pl)
+* [operator -](c8_natural_operator_mi)
+* [operator *](c8_natural_operator_mu)
+* [operator /](c8_natural_operator_di)
+* [operator %](c8_natural_operator_mo)
 
 ## Bitwise Operators ##
 
-* [operator &lt;&lt;](c8_natural_operator_bitwise)
-* [operator >>](c8_natural_operator_bitwise)
-
-Perform bitwise operations on this number.
+* [operator &lt;&lt;](c8_natural_operator_ltlt)
+* [operator >>](c8_natural_operator_gtgt)
 
 ## Assignment Operators ##
 
-* [operator =](c8_natural_operator_assign)
-* [operator +=](c8_natural_operator_assign)
-* [operator -=](c8_natural_operator_assign)
-* [operator *=](c8_natural_operator_assign)
-* [operator /=](c8_natural_operator_assign)
-* [operator %=](c8_natural_operator_assign)
-* [operator &lt;&lt;=](c8_natural_operator_assign)
-* [operator >>=](c8_natural_operator_assign)
-
-Perform assignment operations on this number.
+* [operator =](c8_natural_operator_eq)
+* [operator +=](c8_natural_operator_pleq)
+* [operator -=](c8_natural_operator_mieq)
+* [operator *=](c8_natural_operator_mueq)
+* [operator /=](c8_natural_operator_dieq)
+* [operator %=](c8_natural_operator_moeq)
+* [operator &lt;&lt;=](c8_natural_operator_ltlteq)
+* [operator >>=](c8_natural_operator_gtgteq)
 
 ## Sizing Member Function ##
 
@@ -82,4 +70,8 @@ auto s2 = s0 - s1;
 
 std::cout << s2;
 ```
+
+## See Also ##
+
+* [c8 library](c8)
 

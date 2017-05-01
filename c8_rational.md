@@ -6,43 +6,33 @@
 
 * [rational](c8_rational_rational)
 
-Construct a rational number.
-
 ## Destructor ##
 
 * ~rational
 
-Destroy (and free all resources allocated to) a rational number.
-
 ## Comparison Operators ##
 
-* [operator ==](c8_rational_operator_compare)
-* [operator !=](c8_rational_operator_compare)
-* [operator >](c8_rational_operator_compare)
-* [operator >=](c8_rational_operator_compare)
-* [operator &lt;](c8_rational_operator_compare)
-* [operator &lt;=](c8_rational_operator_compare)
-
-Compare this rational number with another.
+* [operator ==](c8_rational_operator_eqeq)
+* [operator !=](c8_rational_operator_exeq)
+* [operator >](c8_rational_operator_gt)
+* [operator >=](c8_rational_operator_gteq)
+* [operator &lt;](c8_rational_operator_lt)
+* [operator &lt;=](c8_rational_operator_lteq)
 
 ## Arithmetic Operators ##
 
-* [operator +](c8_rational_operator_arithmetic)
-* [operator -](c8_rational_operator_arithmetic)
-* [operator *](c8_rational_operator_arithmetic)
-* [operator /](c8_rational_operator_arithmetic)
-
-Perform arithmetic with this number.
+* [operator +](c8_rational_operator_pl)
+* [operator -](c8_rational_operator_mi)
+* [operator *](c8_rational_operator_mu)
+* [operator /](c8_rational_operator_di)
 
 ## Assignment Operators ##
 
-* [operator =](c8_rational_operator_assign)
-* [operator +=](c8_rational_operator_assign)
-* [operator -=](c8_rational_operator_assign)
-* [operator *=](c8_rational_operator_assign)
-* [operator /=](c8_rational_operator_assign)
-
-Perform assignment operations on this number.
+* [operator =](c8_rational_operator_eq)
+* [operator +=](c8_rational_operator_pleq)
+* [operator -=](c8_rational_operator_mieq)
+* [operator *=](c8_rational_operator_mueq)
+* [operator /=](c8_rational_operator_dieq)
 
 ## Public Member Functions ##
 
@@ -53,4 +43,8 @@ Perform assignment operations on this number.
 * `friend auto operator <<(std::ostream &outstr, const rational &v) -> std::ostream &`
 
 TBD
+
+## See Also ##
+
+* [c8 library](c8)
 
