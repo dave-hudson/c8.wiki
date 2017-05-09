@@ -28,7 +28,7 @@ The code is licensed under a 3-clause BSD license.   See: [[FAQ]]
 
 # Implementation #
 
-It is written in C++14 and makes extensive use of features that do not appear prior to C++11.
+It is written in C++14 and makes extensive use of features that do not appear prior to C++11.  It does use `std::make_unique<>`, and that's not part of the C++11 standard, but it's easy enough to find an implementation that works in C++ should the need arise.
 
 # Development Notes #
 
